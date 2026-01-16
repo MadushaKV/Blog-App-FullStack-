@@ -1,0 +1,95 @@
+.container{
+}
+
+.editor{
+    display: flex;
+    gap: 20px;
+    position: relative;
+}
+
+.addButton{
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    background-color: var(--textColor);
+    color: var(--bg);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.buttonIMG{
+
+}
+
+
+.add{
+    display: flex;
+    gap: 20px;
+    background-color: var(--bg);
+    position: absolute;
+    z-index: 999;
+    width: 100%;
+    left: 50px;
+}
+
+.input::placeholder{
+    color: #b3b3b1;
+}
+
+.input{
+    padding: 50px;
+    font-size: 64px;
+    border: none;
+    outline: none;
+    color: var(--textColor);
+    background-color: transparent;
+}
+
+/* --- NEW / EDITED SELECT STYLES --- */
+.select {
+    /* Match input style properties */
+    padding: 20px 10px; /* Reduced vertical padding but kept horizontal padding */
+    font-size: 24px;    /* Smaller than title but still large and legible */
+    border: none;
+    outline: none;
+    color: var(--textColor);
+    background-color: transparent;
+    border-bottom: 2px solid var(--softTextColor); /* A subtle separator */
+    width: 100%; /* Take full width of the container */
+    cursor: pointer;
+    margin-bottom: 15px;
+
+    /* Reset default appearance */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+/* ---------------------------------- */
+
+.textArea{
+    width: 100%;
+}
+
+.publish{
+    margin-top: 30px;
+    padding: 12px 24px;
+    border: none;
+    background-color: #1a8917;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 18px;
+    width: fit-content;
+}
+
+
+@media (max-width: 768px) {
+    .publish {
+        width: 100%;
+        text-align: center;
+    }
+}

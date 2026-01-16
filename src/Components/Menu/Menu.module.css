@@ -1,0 +1,91 @@
+.container{
+    flex: 2;
+    margin-top: 80px;
+}
+
+.subTittle{
+    color: gray;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.tittle{
+    font-size: 1.3rem;
+}
+
+.items{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    margin-top: 35px;
+    margin-bottom: 60px;
+}
+
+.item{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.imgContainer{
+    flex: 1;
+    aspect-ratio: 1/1;
+    position: relative;
+}
+
+.image{
+    object-fit: cover;
+    border-radius: 50%;
+    border: solid 3px gray;
+}
+
+.textContainer{
+    flex: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+} 
+
+.postTitle{
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--softTextColor);
+    cursor: pointer;
+}
+
+.detail{
+    font-size: 12px;
+}
+
+.category{
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    color: white;
+    width: max-content;
+}
+
+.category.travel{
+    background-color: #ff7857;
+}
+.category.food{
+    background-color: #ffb14f;
+}
+.category.culture{
+    background-color: #7fb881;
+}
+.category.fashion{
+    background-color: #ff7887;
+}
+.category.coding{
+    background-color: #775aec;
+}
+.category.style{
+    background-color: #789cff;
+}
+
+@media screen and (max-width: 1024px) {
+    .container{
+        display: none;
+    }
+}

@@ -1,0 +1,125 @@
+/* --- Global Styles --- */
+/* body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+} */
+
+.container {
+    width: 90%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.h2{
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.h3{
+
+}
+
+.input{
+    padding: 1rem;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    color: var(--textColor);
+    background-color: transparent;
+    border-bottom: var(--softTextColor) 1px solid;
+}
+
+/* --- Header & Footer --- */
+.headerTitle {
+    /* background: #333; */
+    color: var(--textColor);
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: var(--softTextColor) 3px solid;
+    text-align: center;
+}
+
+.headerTitle .h100 {
+    margin: 0;
+    font-size: 2.5em;
+    padding-bottom: 20px;
+}
+
+/* footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #333;
+    color: #fff;
+    margin-top: 20px;
+} */
+
+/* --- Section Styling (About Us & Contact Us) --- */
+.aboutsection, .teamsection, .contactinfo, .contactformsection {
+    padding: 20px;
+    margin-bottom: 20px;
+    background: transparent;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.teammember {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* --- Contact Form Styles --- */
+.contactform .form-group {
+    margin-bottom: 15px;
+}
+
+.contactform label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contactform input[type="text"],
+.contactform input[type="email"],
+.contactform textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Important for padding to not expand width */
+}
+
+.contactform textarea {
+    resize: vertical;
+}
+
+/* --- Button Styling --- */
+.button {
+    display: inline-block; /* Crucial: Allows it to be centered by text-align */
+    background: #03700a;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border-radius: 10px;
+    margin-top: 0.5rem;
+}
+
+.buttonContainer {
+    text-align: center; 
+
+}
+
+.button:hover {
+    background: #0056b3;
+}
